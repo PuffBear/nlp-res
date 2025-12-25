@@ -1,3 +1,4 @@
 .vscode/
 data/
 pdxvenv/
+.DS_Store
