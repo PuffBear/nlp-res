@@ -1,0 +1,16 @@
+Updated final-stance dataset with requested low-quality keyword exclusions.
+Distances are perpendicular to the diagonal y=x, in percentage points.
+Minimum rows per party-language cell: > 20
+
+Pro Ruling (n=19 keywords)
+  RMSE: 6.253
+  MAE: 4.021
+  MedianAbs: 2.056
+  MeanSigned: 0.193
+
+Pro Opposition (n=20 keywords)
+  RMSE: 5.058
+  MAE: 3.722
+  MedianAbs: 2.751
+  MeanSigned: 0.053
+
